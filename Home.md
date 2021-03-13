@@ -1,4 +1,4 @@
-# Welcome to the Dynaframe3 wiki!
+# Welcome to the Dynaframe wiki!
 
 ## What is Dynaframe2:
  Dynaframe2 is an application designed to run mainly on a raspberry pi connected to a monitor which is meant to act as a picture frame.  It supports both images and videos, with crossfading effects between images. It also supports a clock/filename, a webUI so it can be controlled via a phone/tablet, syncing between multiple frames, playlists, and more.  The main reason I created it is that I wanted to have dynamic digital picture frames that could do more than just images.  
